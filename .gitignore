@@ -1,0 +1,24 @@
+# Build output (compiled DLLs and intermediates)
+bin/
+obj/
+
+# Visual Studio / Rider / VS Code user-specific files
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userprefs
+
+# NuGet packages folder (restored automatically on build)
+packages/
+
+# Release zips produced by the ModBuildConfig package
+*.zip
+
+# Logs and crash dumps
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
