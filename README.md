@@ -18,10 +18,11 @@
 
 # Useful Websites
 
-{Make a list of websites that you found helpful in this project}
-
-- [Web Site Name](http://url.link.goes.here)
-- [Web Site Name](http://url.link.goes.here)
+- [Visual Studio](https://visualstudio.microsoft.com/vs/community/)
+- [NuGet](https://www.nuget.org/packages/Pathoschild.Stardew.ModBuildConfig)
+- [Stardew Valley Modding Wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/Get_Started)
+- [SMAPI](https://smapi.io/)
+- [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915?tab=description)
 
 # Future Work
 
