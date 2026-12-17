@@ -1,20 +1,21 @@
 # Overview
 
-{Important! Do not say in this section that this is college assignment. Talk about what you are trying to accomplish as a software engineer to further your learning.}
+I used C#, SMAPI, and the Content Patcher to add a new NPC to the Stardew Valley Game.
 
-{Provide a description of the software that you wrote to demonstrate the C# language.}
-
-{Describe your purpose for writing this software.}
-
-{Provide a link to your YouTube demonstration. It should be a 4-5 minute demo of the software running and a walkthrough of the code. Focus should be on sharing what you learned about the language syntax.}
+My purpose in writing this software was to help improve my C# and get used to using other people's libraries and editing pre-exiting code.
 
 [Software Demo Video](http://youtube.link.goes.here)
 
 # Development Environment
 
-{Describe the tools that you used to develop the software}
+Tools I used to make this mod:
+- Jazzybee's portrait maker (for the NPC's portrait),
+- Aseprite (to draw the NPC sprite sheet)
+- Visual Studio & Visual Studio Code (to write and build the project)
+- SMAPI (to load and make the mod)
+- Content Patcher (to add the NPC to the game)
 
-{Describe the programming language that you used and any libraries.}
+I used C# and json files to make the mod as well as using the SMAPI library and NuGet's mod build package.
 
 # Useful Websites
 
@@ -27,8 +28,8 @@
 
 # Future Work
 
-{Make a list of things that you need to fix, improve, and add in the future.}
-
-- Item 1
-- Item 2
-- Item 3
+- Add a sailboat at the dock's that Pearl will live in.
+- Fix her icon with the Mod that add's NPC icons to the map.
+- Allow Pearl to participate in holidays
+- Add dialogue for holidays, seasons, and weather
+- Make Heart events and cutscenes
