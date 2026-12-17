@@ -10,6 +10,40 @@
       "Action": "Load",
       "Target": "Portraits/{{ModId}}_Pearl",
       "FromFile": "assets/PearlPortraits.png"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "Entries": {
+        "{{ModId}}_Pearl": {
+          "DisplayName": "Pearl",
+          "BirthSeason": "Spring",
+          "BirthDay": 1,
+          "HomeRegion": "Town",
+          "Gender": "Female",
+          "Age": "Adult",
+          "Manner": "Neutral",
+          "SocialAnxiety": "Neutral",
+          "Optimism": "Neutral",
+          "CanBeRomanced": false,
+          "Calendar": "AlwaysShown",
+          "SocialTab": "UnknownUntilMet",
+
+          "Home": [
+            {
+              "Id": "Home",
+              "Location": "Town",
+              "Tile": { "X": 50, "Y": 60 },
+              "Direction": "down"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "Action": "Load",
+      "Target": "Characters/Dialogue/{{ModId}}_Pearl",
+      "FromFile": "assets/dialogue.json"
     }
   ]
 }
