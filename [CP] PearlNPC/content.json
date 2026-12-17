@@ -1,0 +1,15 @@
+{
+  "Format": "2.5.0",
+  "Changes": [
+    {
+      "Action": "Load",
+      "Target": "Characters/{{ModId}}_Pearl",
+      "FromFile": "assets/PearlSprites.png"
+    },
+    {
+      "Action": "Load",
+      "Target": "Portraits/{{ModId}}_Pearl",
+      "FromFile": "assets/PearlPortraits.png"
+    }
+  ]
+}

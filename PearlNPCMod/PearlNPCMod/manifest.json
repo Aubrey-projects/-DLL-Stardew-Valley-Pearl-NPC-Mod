@@ -2,7 +2,7 @@
     "Name": "[DLL] Pearl NPC Mod",
     "Author": "Aubrey Jensen",
     "Version": "1.0.0",
-    "Description": "This adds a new NPC named Pearl to the Stardew Valley game.",
+    "Description": "This adds the logic of the NPC, Pearl.",
     "UniqueID": "AubreyJensen.PearlNPCModDLL",
     "EntryDll": "PearlNPCMod.dll",
     "UpdateKeys": []

@@ -1,0 +1,11 @@
+{
+    "Name": "Pearl NPC",
+    "Author": "Aubrey Jensen",
+    "Version": "1.0.0",
+    "Description": "This adds the new NPC, Pearl, to the Stardew Valley game.",
+    "UniqueID": "AubreyJensen.PearlNPC",
+    "UpdateKeys": [],
+    "ContentPackFor": {
+        "UniqueID": "Pathoschild.ContentPatcher"
+    }
+}

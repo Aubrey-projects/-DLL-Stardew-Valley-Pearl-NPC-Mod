@@ -23,6 +23,7 @@
 - [Stardew Valley Modding Wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/Get_Started)
 - [SMAPI](https://smapi.io/)
 - [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915?tab=description)
+- [Character Portrait maker](https://jazzybee.itch.io/sdvcharactercreator)
 
 # Future Work
 
