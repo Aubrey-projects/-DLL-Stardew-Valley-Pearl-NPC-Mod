@@ -32,8 +32,8 @@
           "Home": [
             {
               "Id": "Home",
-              "Location": "Town",
-              "Tile": { "X": 50, "Y": 60 },
+              "Location": "Beach",
+              "Tile": { "X": 11, "Y": 31 },
               "Direction": "down"
             }
           ]
