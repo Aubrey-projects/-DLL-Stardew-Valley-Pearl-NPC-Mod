@@ -4,7 +4,7 @@ I used C#, SMAPI, and the Content Patcher to add a new NPC to the Stardew Valley
 
 My purpose in writing this software was to help improve my C# and get used to using other people's libraries and editing pre-exiting code.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/EprjghAPge8)
 
 # Development Environment
 
